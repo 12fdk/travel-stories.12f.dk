@@ -69,6 +69,7 @@ Estimates below are *educated guesses* — confirm with a real tool before sched
 | 20 | carry on packing list | 1k–5k | 35–45 | Informational (HARD — long-tail angle only) | ☐ |
 | 31 | how to plan a road trip ✅ | 100–500 | 10–25 | Informational (long-tail inside "how to plan a trip") | ☐ |
 | 32 | how to plan your first trip abroad ✅ | 100–500 | 10–25 | Informational (long-tail inside "how to plan a trip") | ☐ |
+| 33 | how to plan a trip with friends ✅ | 100–300 | 10–25 | Informational (long-tail inside "how to plan a trip") | ☐ |
 
 ### Tier C — Comparison / decision-stage
 
