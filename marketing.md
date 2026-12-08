@@ -221,7 +221,6 @@ weeks. Hooks never state an unverified date or any statistic.
 
 | Week of | # | Format | Feature / message | Hook (first 1–2 s) | Music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Dec 14 | 2 | Carousel | Day-by-day plans | "New Year's Eve in Sydney: where to be at midnight, and the days around it." | — | harbour at golden dusk from a ferry, water reflections | posted 2026-12-07 6b1744f501a0b8d5d1cf |
 | Dec 14 | 3 | Reel | Travel diary | "Vienna Christmas market crawl: which stall had the best punch? Note it on the day." | v0 c-major | yellow palace facade in snow, steaming mugs close-up (no faces) | queued |
 | Dec 14 | 4 | Carousel | Packing list | "New Year's in Reykjavik: the packing list for 4 hours of daylight." | — | colourful roofs under snow, dim blue midday light | queued |
 | Dec 21 | 1 | Reel | Offline access | "New Year's Eve in Amsterdam, network jammed at midnight: the plan still opens." | v3 e-min | canal at night, frost on a bike, fireworks bokeh | queued |
