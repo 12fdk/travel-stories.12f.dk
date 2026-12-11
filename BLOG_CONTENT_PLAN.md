@@ -66,7 +66,7 @@ Estimates below are *educated guesses* — confirm with a real tool before sched
 | 17 | travel documents checklist ✅ | 300–800 | 15–25 | Checklist | ☐ |
 | 18 | trip planning timeline (what to do 3/2/1 months out) ✅ | 100–300 | 10–20 | Informational | ☐ |
 | 19 | how much cash to bring on vacation ✅ | 200–500 | 10–20 | Informational | ☐ |
-| 20 | carry on packing list | 1k–5k | 35–45 | Informational (HARD — long-tail angle only) | ☐ |
+| 20 | carry on packing list ✅ | 1k–5k | 35–45 | Informational (HARD — long-tail angle only) | ☐ |
 | 31 | how to plan a road trip ✅ | 100–500 | 10–25 | Informational (long-tail inside "how to plan a trip") | ☐ |
 | 32 | how to plan your first trip abroad ✅ | 100–500 | 10–25 | Informational (long-tail inside "how to plan a trip") | ☐ |
 | 33 | how to plan a trip with friends ✅ | 100–300 | 10–25 | Informational (long-tail inside "how to plan a trip") | ☐ |
