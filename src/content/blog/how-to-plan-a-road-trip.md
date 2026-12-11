@@ -27,6 +27,10 @@ faq:
   - question: "Can I plan an Iceland road trip the same way?"
     answer: "Yes, with extra constraints that change the plan. Iceland's F-roads are unpaved mountain roads that require a 4x4 and are open only in the summer months — the road authority publishes current conditions at road.is (umferdin.is). Standard rental collision cover in Iceland commonly excludes gravel, wind-driven sand, and volcanic ash, so check whether your rental agreement includes gravel and sand/ash protection before you drive anything unpaved. Daylight is short in winter, which shortens the practical driving day. Check those limits against the official road and travel-safety sources rather than assuming a ring-road plan works year-round."
 relatedSlugs: ["how-to-plan-a-trip-step-by-step", "trip-planning-timeline", "how-to-budget-for-a-trip"]
+relatedPackingLists:
+  - "road-trip-packing-list"
+  - "what-to-pack-for-iceland-in-summer"
+  - "camping-packing-list"
 draft: false
 ---
 

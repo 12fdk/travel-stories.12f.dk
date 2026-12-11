@@ -1,11 +1,12 @@
 ---
-title: "Travel Planner App Costs 2026: TripIt $49 vs Wanderlog $39.99"
-description: "Wanderlog Pro is $39.99/year, TripIt Pro $49/year, Travel Stories $1.99 once. What each trip planner's paid tier adds — and which one is worth it."
-lede: "TripIt is the best app for automatically organising bookings — forward a confirmation email and your itinerary builds itself, with Pro at $49 per year. Wanderlog is the best app for planning a trip with other people on a shared map, with Pro at $39.99 per year. Travel Stories is a simpler iPhone-only planner that covers itinerary, budget, packing, and a travel diary offline with no account, for a one-time $1.99 instead of a subscription."
+title: "Wanderlog vs TripIt (2026): Pro $39.99 vs $49 a Year, Compared"
+description: "Wanderlog Pro costs $39.99/year, TripIt Pro $49/year, and both apps are free to start. Price table, what each paid tier adds, and a $1.99 one-time option."
+lede: "Wanderlog Pro costs $39.99 per year and TripIt Pro costs $49 per year, and both apps have a free tier. TripIt is the best app for automatically organising bookings — forward a confirmation email and your itinerary builds itself, with Pro at $49 per year. Wanderlog is the best app for planning a trip with other people on a shared map, with Pro at $39.99 per year. Travel Stories is a simpler iPhone-only planner that covers itinerary, budget, packing, and a travel diary offline with no account, for a one-time $1.99 instead of a subscription."
 keyword: "tripit vs wanderlog"
 cover: "/blog/tripit-vs-wanderlog-vs-travel-stories.webp"
 coverAlt: "Flat lay of trip planning: smartphone, camera, notebook, sunglasses, and coffee on a wooden table"
 publishDate: 2026-07-16
+updatedDate: 2026-12-11
 author: Robert Jensen
 tags: ["app comparison", "trip planning"]
 tldr:
@@ -20,6 +21,8 @@ faq:
     answer: "TripIt Pro costs $49 per year as a subscription, with a 30-day free trial. The free TripIt tier still handles the core email-forwarding itinerary building; Pro adds real-time flight alerts, seat tracking, fare refund monitoring, alternate flight search, and reward-programme tracking."
   - question: "How much does Wanderlog Pro cost in 2026?"
     answer: "Wanderlog Pro costs $39.99 per year, sold as an annual plan. The free tier already includes collaborative planning, unlimited places, and the map-based itinerary. Pro adds offline maps, route optimisation, Google Maps export, automatic Gmail import of bookings, an AI assistant, and unlimited attachments."
+  - question: "Is Wanderlog free?"
+    answer: "Yes. Wanderlog's free tier has no time limit and includes unlimited trips, collaborative planning, unlimited places and the map-based itinerary. Wanderlog Pro ($39.99 per year) adds offline maps, route optimisation, Google Maps export and automatic Gmail import of bookings."
   - question: "Is there a trip planner app without a subscription?"
     answer: "Yes. Travel Stories for iPhone charges a one-time $1.99 for its Premium Lifetime unlock instead of a recurring fee. The free version includes one trip with every feature — itinerary with maps, bookings, expenses, packing lists, and a travel diary — and the one-time purchase unlocks unlimited trips, spending charts, calendar export, and trip sharing. It works fully offline with no account."
   - question: "Does Travel Stories replace TripIt or Wanderlog?"
@@ -43,11 +46,13 @@ These three apps get compared constantly, but they were built to solve three dif
 
 **Travel Stories** is a simpler, self-contained iPhone planner. One app holds the itinerary with maps, bookings, tasks, expenses against a budget, packing lists, and a travel diary with photos — all stored on your phone, working fully offline, with no account to create. Its pricing is the outlier: instead of a subscription, the full unlock is a one-time $1.99.
 
-The pricing models are the sharpest dividing line, so let us get the verified numbers on the table first (checked July 2026, from each product's own pricing pages):
+The pricing models are the sharpest dividing line, so let us get the verified numbers on the table first (first checked July 2026 from each product's own pricing pages, re-checked December 2026):
 
-- **TripIt Pro: $49 per year**, subscription, 30-day free trial. A free tier exists.
-- **Wanderlog Pro: $39.99 per year**, sold as an annual plan. A free tier exists.
-- **Travel Stories Premium Lifetime: $1.99, one payment**, no recurring charge. The free version includes one complete trip.
+| App | Free tier | Paid tier | Billing |
+|---|---|---|---|
+| TripIt | Yes: itinerary from forwarded emails, calendar sync, maps | **TripIt Pro: $49/year** | Annual subscription, 30-day free trial |
+| Wanderlog | Yes: unlimited trips, collaborative map planning | **Wanderlog Pro: $39.99/year** | Annual plan, no monthly option |
+| Travel Stories | Yes: one complete trip with every feature | **Premium Lifetime: $1.99** | One payment, no renewal |
 
 ## What does TripIt do best?
 

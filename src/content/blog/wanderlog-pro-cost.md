@@ -1,11 +1,12 @@
 ---
-title: "How Much Does Wanderlog Pro Cost? (2026 Pricing)"
-description: "Wanderlog Pro is $39.99/year (list $49.99). What the paid tier unlocks, what free keeps, and the honest maths before you pay."
-lede: "Wanderlog Pro costs $39.99 per year as of 2026, on top of a genuinely usable free tier. The number itself is not the story: what you pay for is offline maps, route optimisation, and exports — and whether any of those are worth a yearly renewal for the way you travel is the real question. Here is the pricing, feature by feature, with the math done out."
+title: "Wanderlog Pro Cost (2026): $39.99/Year, and Is Wanderlog Free?"
+description: "Wanderlog is free; Wanderlog Pro costs $39.99/year (list $49.99), with no monthly plan. Price table, what Pro adds, and how it compares to TripIt Pro."
+lede: "Wanderlog Pro costs $39.99 per year as of 2026 (list price $49.99, no monthly plan), and Wanderlog itself is free to use. The number itself is not the story: what you pay for is offline maps, route optimisation, and exports — and whether any of those are worth a yearly renewal for the way you travel is the real question. Here is the pricing, feature by feature, with the math done out."
 keyword: "wanderlog pro cost"
 cover: "/blog/wanderlog-pro-cost.png"
 coverAlt: "A travel document flat lay on a wooden desk: open and closed passports, boarding passes, wallets and sunglasses"
 publishDate: 2026-10-11
+updatedDate: 2026-12-11
 author: Robert Jensen
 tags: ["trip planning", "app comparison"]
 tldr:
@@ -14,15 +15,15 @@ tldr:
   - "Over five years the paid tier costs roughly $200 — which is a fair price if you travel with a group and need offline maps, and a hard sell if you plan one solo trip a year."
   - 'If you want the itinerary, budget, packing and diary features without a subscription, <a href="https://apps.apple.com/app/id6756801168?ct=blog-wanderlog-pro-cost&mt=8">Travel Stories</a> is $1.99 one-time instead.'
 faq:
-  - question: "How much does Wanderlog Pro cost in 2026?"
+  - question: "How much is Wanderlog Pro?"
     answer: "Wanderlog Pro is priced at $39.99 per year on the official pricing page, billed annually. The standard list price has been $49.99, with the $39.99 figure currently shown as a discounted rate. Check the page when you subscribe, since the promotional pricing can change."
   - question: "Is there a Wanderlog Pro monthly option?"
     answer: "Wanderlog's Pro offering is an annual plan rather than a per-month subscription. The free tier has no time limit, so you can keep using it for as long as you like before deciding whether the annual fee is worth it."
   - question: "What do you actually get with Wanderlog Pro?"
     answer: "The paid tier adds offline maps, route optimisation for your day-by-day plan, Google Maps export, automatic import of bookings from Gmail, an AI assistant, and unlimited attachments. The free tier already includes unlimited trips, collaborative editing and map-based planning."
-  - question: "Is Wanderlog free to use?"
+  - question: "Is Wanderlog free?"
     answer: "Yes — the free tier is usable indefinitely and covers most of the planning workflow: unlimited trips, places, a shared map and collaborative editing. What the free tier does not include is offline access and the exports, which is the feature most people discover they want when they are mid-trip without signal."
-  - question: "How does Wanderlog Pro compare to TripIt Pro on price?"
+  - question: "Wanderlog vs TripIt: which is cheaper?"
     answer: "TripIt Pro is $49 per year and Wanderlog Pro is $39.99 per year, so the two are close — about ten dollars a year apart. They solve different problems, though: TripIt is about automatically assembling itineraries from confirmation emails, while Wanderlog is about planning what to do on a shared map. The price difference is not the deciding factor."
 relatedSlugs: ["tripit-vs-wanderlog-vs-travel-stories", "trip-planner-app-no-subscription", "best-trip-planner-apps"]
 draft: false
