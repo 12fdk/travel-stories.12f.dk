@@ -125,6 +125,14 @@ export const CURATED_PAGES: CuratedPage[] = [
         heading: "Skip the cash, bring the sunglasses",
         body: "Iceland is close to cashless — cards work at fuel pumps, toilets, and remote cafés, so exchanging money is largely wasted effort. Do bring sunglasses: the sun stays low even at midday, and low-angle glare off wet roads and glaciers is constant. And buy alcohol at the arrivals duty-free before you leave the airport, unless you enjoy paying triple.",
       },
+      {
+        heading: "Boots you have already broken in",
+        body: "Most of the sights are a short walk from a car park, but the walk is over wet gravel, moss, lava rock and spray from the waterfall. Trainers are soaked within the hour. Bring waterproof hiking boots with ankle support, and wear them in at home first — a blister on day two of a Ring Road trip follows you for the rest of the week. Add a pair of dry shoes for the car and the guesthouse.",
+      },
+      {
+        heading: "Pack for the route, not just the weather",
+        body: "Where you drive decides part of the bag. Iceland's F-roads are unpaved mountain roads that need a 4x4 and open only in the summer months, with dates that shift each year, so check current conditions at umferdin.is (road.is) and the safety advice at safetravel.is before you plan a day in the Highlands. Standard rental cover often excludes gravel and sand or ash damage, so read the rental agreement before you leave the tarmac. On remote stretches, fuel and shops are far apart: carry water, snacks and a car charger.",
+      },
     ],
     extras: [
       { id: "is-overtrousers", category: "clothing", label: "Waterproof over-trousers", note: "The item most people regret leaving at home." },
@@ -132,6 +140,9 @@ export const CURATED_PAGES: CuratedPage[] = [
       { id: "is-swim", category: "clothing", label: "Swimwear and flip-flops", note: "Every town has a geothermal pool; a naked pre-shower is required and enforced." },
       { id: "is-buff", category: "clothing", label: "Buff or neck gaiter", note: "Wind-driven rain finds the gap between collar and hood." },
       { id: "is-carsick", category: "health", label: "Motion sickness tablets", note: "The Ring Road plus gravel side roads plus a boat tour is a lot of movement." },
+      { id: "is-boots", category: "clothing", label: "Broken-in waterproof hiking boots", note: "Waterfall paths are wet gravel and lava rock; trainers do not last the day." },
+      { id: "is-hat-gloves", category: "clothing", label: "Warm hat and light gloves", note: "Glacier walks and boat tours are colder than the town, even in July." },
+      { id: "is-bottle", category: "gear", label: "Refillable water bottle", note: "Tap water is drinkable, so there is no need to buy it bottled." },
       { id: "is-dutyfree", category: "documents", label: "Duty-free plan for alcohol", note: "Buy on arrival at Keflavík; state-monopoly prices in town are roughly triple." },
     ],
     faq: [
@@ -147,8 +158,16 @@ export const CURATED_PAGES: CuratedPage[] = [
         question: "Do I need cash in Iceland?",
         answer: "Almost never. Cards are accepted essentially everywhere, including small rural petrol stations and swimming pools. Spend the planning effort elsewhere: buy alcohol at the Keflavík arrivals duty-free, where prices are roughly a third of the state-monopoly shops in town, and pack an eye mask, because it does not get dark in June and curtains rarely help.",
       },
+      {
+        question: "What shoes should I wear in Iceland in summer?",
+        answer: "Waterproof hiking boots with ankle support, worn in before the trip. Paths to waterfalls and viewpoints are short but wet, over gravel, moss and lava rock, and trainers are soaked within the hour. Bring a second, dry pair for the car and the evenings.",
+      },
+      {
+        question: "Can I drive the F-roads in Iceland in summer?",
+        answer: "Only in a 4x4, and only once each road opens. F-roads are unpaved mountain roads that open in the summer months, on dates that change every year. Check current conditions at umferdin.is (road.is) and the advice at safetravel.is, and check that your rental agreement covers gravel and sand or ash damage before you leave the paved road.",
+      },
     ],
-    related: ["packing-list-for-international-travel", "how-to-budget-for-a-trip"],
+    related: ["how-to-plan-a-road-trip", "packing-list-for-international-travel", "travel-documents-checklist", "how-to-budget-for-a-trip"],
   }),
 
   p({
