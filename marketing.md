@@ -1,6 +1,6 @@
 # Travel Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-12 (no post due — Dec 21 #1 window opens 2026-12-14; Dec 14 #3 row pruned after Postiz publish; review run logged)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-13 (no post due — Dec 21 #1 window opens 2026-12-14; review run logged)
 
 ## 1. What this is & how it's updated
 
@@ -487,6 +487,8 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-10 | REVIEW RUN: none due (Thursday; §7 runs Mondays — the Mon 2026-12-14 window re-runs the NO-DATA posts flagged 2026-12-07: 6b0629f8, 6b07752b, 6b08cd5b, 6b0ccfe2 + the 5 flagged 2026-11-30: 6afb96dd, 6afcf103, 6afe3b0d, 6b039986, 6b04cf9a) | — | NO-DATA | Built §6 Dec 14 #5 (road-trip reel, Postiz cmxgwd02t, ready 2026-12-15T23:00Z) tonight. Schedule: Reykjavik 2026-12-14T15:00Z the only post in the rolling 7 days; 20h gap to 12-15T23:00Z = 32h; no failed posts. plan_prune: nothing to remove. |
 | 2026-12-11 | REVIEW RUN: none due (Friday; §7 runs Mondays — the Mon 2026-12-14 window re-runs the NO-DATA posts flagged 2026-12-07/11-30) | — | NO-DATA | No row due: Dec 14 week complete (all 5 rows built/published); first queued row Dec 21 #1 (week starts 2026-12-21, 10 days out — outside the 7-day window; the window opens 2026-12-14). Schedule: Reykjavik 2026-12-14T15:00Z and Provence 2026-12-15T23:00Z ready, no failed posts, next allowed feed post 2026-12-11T00:00Z. plan_prune: nothing to remove. |
 | 2026-12-12 | REVIEW RUN: none due (Saturday; §7 runs Mondays — the Mon 2026-12-14 window re-runs the NO-DATA posts flagged 2026-12-07/11-30) | — | NO-DATA | No row due: Dec 14 week complete (all 5 rows built; Dec 14 #3 Vienna row pruned tonight after Postiz publish 2026-12-08); first queued row Dec 21 #1 (week starts 2026-12-21, 9 days out — outside the 7-day window; the window opens 2026-12-14). Schedule: Reykjavik 2026-12-14T15:00Z + Provence 2026-12-15T23:00Z ready, no failed posts, next allowed feed post 2026-12-12T00:00Z. Funnel 7d: 0 social-landing, 1 store tap, 64pv/55 visits, google top referrer. plan_prune: removed 1 published row (Dec 14 #3). |
+
+REVIEW RUN: none due (Sunday; §7 runs Mondays — the Mon 2026-12-14 window re-runs the NO-DATA posts flagged 2026-12-07/11-30) | — | NO-DATA | No row due: first queued row Dec 21 #1 (week starts 2026-12-21, 8 days out — outside the 7-day window; the window opens 2026-12-14). Schedule: Reykjavik 2026-12-14T15:00Z and Provence 2026-12-15T23:00Z ready, no failed posts, nothing queued on the 12F platform. plan_prune: nothing to remove. Funnel 7d: 0 social-landing, 1 store tap, 59pv/50 visits, google top referrer.
 
 ## 9. Open questions & watch items
 
