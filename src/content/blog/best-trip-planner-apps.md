@@ -6,7 +6,7 @@ keyword: "best trip planner apps"
 cover: "/blog/best-trip-planner-apps.webp"
 coverAlt: "A canvas backpack on a stone wall at a coastal cliff viewpoint, with turquoise water and limestone cliffs beyond"
 publishDate: 2026-07-14
-updatedDate: 2026-07-16
+updatedDate: 2026-12-13
 author: Robert Jensen
 tags: ["apps", "trip planning", "comparison"]
 tldr:
@@ -133,6 +133,8 @@ Skip the suspense — match yourself to a row:
 - **You take a few personal trips a year and want everything — plan, budget, documents, packing, photos — in one offline app with no account and no subscription:** Travel Stories. That is precisely the traveler we built it for, right down to [tracking your budget](/blog/how-to-budget-for-a-trip/) inside the same app that holds the itinerary.
 
 The pattern worth noticing: the subscription apps earn their fee when travel is *frequent* or *collaborative*, because automation and sync are ongoing services. For everyone else, paying monthly for a few trips a year is the mismatch — which is exactly why we priced Travel Stories as a one-time purchase.
+
+**Once you've landed, a different question takes over:** where to eat right now. A trip planner holds the plan, but it can't tell you which place near the hotel is still open at 21:30, does vegan or halal, or has a step at the door. For that we make a separate one-time-purchase app, [NearEats](https://neareats.12f.dk/find/restaurant-finder-app-for-travel/), which shows nearby restaurants, cafes and bars with open-now status, diet and access details and the walking time.
 
 ## Put it into practice
 
