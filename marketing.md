@@ -235,7 +235,6 @@ weeks. Hooks never state an unverified date or any statistic.
 
 | Week of | # | Format | Feature / message | Hook (first 1–2 s) | Music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Dec 14 | 4 | Carousel | Packing list | "New Year's in Reykjavik: the packing list for 4 hours of daylight." | — | colourful roofs under snow, dim blue midday light | built 2026-12-09 postiz:cmxfctepw0019uw7rrl0jr9w0 ts-social-20261209-4 |
 | Dec 14 | 5 | Reel | Road trip (route + expenses) | "Driving south for Christmas, Lyon to Provence: 3 stops on the map, every fuel stop logged." | v3 e-min | frosted lavender rows and an empty plane-tree road at dawn, pale gold | built 2026-12-10 postiz:cmxgwd02t001muw7rryopvcsc ts-social-20261214-5 |
 | Dec 21 | 1 | Reel | Offline access | "New Year's Eve in Amsterdam, network jammed at midnight: the plan still opens." | v2 g-min | canal at night, frost on a bike, fireworks bokeh | queued |
 | Dec 21 | 2 | Carousel | Several trips, one app | "2027: Porto in March, Croatia in June, Japan in autumn — where do the plans live?" | — | paper atlas and passport flat-lay, crisp white January sun | queued |
