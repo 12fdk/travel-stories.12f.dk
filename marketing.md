@@ -235,8 +235,7 @@ weeks. Hooks never state an unverified date or any statistic.
 
 | Week of | # | Format | Feature / message | Hook (first 1–2 s) | Music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Dec 14 | 5 | Reel | Road trip (route + expenses) | "Driving south for Christmas, Lyon to Provence: 3 stops on the map, every fuel stop logged." | v3 e-min | frosted lavender rows and an empty plane-tree road at dawn, pale gold | built 2026-12-10 postiz:cmxgwd02t001muw7rryopvcsc ts-social-20261214-5 |
-| Dec 21 | 1 | Reel | Offline access | "New Year's Eve in Amsterdam, network jammed at midnight: the plan still opens." | v2 g-min | canal at night, frost on a bike, fireworks bokeh | queued |
+| Dec 21 | 1 | Reel | Offline access | "New Year's Eve in Amsterdam, network jammed at midnight: the plan still opens." | v2 g-min | canal at night, frost on a bike, fireworks bokeh | built 2026-12-16 postiz:cmxpe2mn9000quw99fpwxlkh4 ts-social-20261221-1 |
 | Dec 21 | 2 | Carousel | Several trips, one app | "2027: Porto in March, Croatia in June, Japan in autumn — where do the plans live?" | — | paper atlas and passport flat-lay, crisp white January sun | queued |
 | Dec 21 | 3 | Reel | Countdown widget | "Japan in April, 100 days away: the countdown widget does the waiting." | v1 a-major | a snow-capped volcano over a still lake, crisp blue sky | queued |
 | Dec 21 | 4 | Carousel | Travel diary / archive | "Thailand, Madeira, Lisbon: every 2026 trip's photos and notes, kept by day." | — | postcards and ticket stubs on dark wood, warm lamp light | queued |
