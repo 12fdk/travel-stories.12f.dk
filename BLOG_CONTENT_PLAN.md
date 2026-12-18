@@ -44,7 +44,7 @@ Estimates below are *educated guesses* — confirm with a real tool before sched
 |---|---|---|---|---|---|
 | 1 | best trip planner apps ✅ | 1k–3k | 30–45 | Commercial/round-up | ☐ |
 | 2 | trip planner app no subscription | 50–200 | 5–15 | Commercial (perfect intent match) | ☐ |
-| 3 | tripit alternative | 300–800 | 15–25 | Commercial | ☐ |
+| 3 | tripit alternative ✅ | 300–800 | 15–25 | Commercial | ☐ |
 | 4 | wanderlog alternative | 100–400 | 10–20 | Commercial | ☐ |
 | 5 | free travel planner app | 300–700 | 20–30 | Commercial | ☐ |
 | 6 | travel journal app | 500–1.5k | 20–35 | Commercial | ☐ |
@@ -124,7 +124,7 @@ Each post links to 2–3 others (internal linking), includes a contextual CTA to
 | 5 | ★ Pillar | How to Keep a Travel Journal (That You'll Actually Finish) | how to keep a travel journal | Guide | 2,200 | [x] |
 | 6 | Checklist | The Travel Checklist Before Leaving Home | travel checklist before leaving | Checklist | 1,500 | [x] |
 | 7 | ★ Freebie | The Free Travel Budget Template (PDF + Google Sheet) | travel budget template | Template + guide | 2,000 | [x] |
-| 8 | Comparison | Looking for a TripIt Alternative? Start Here | tripit alternative | Comparison | 1,800 | ☐ |
+| 8 | Comparison | Looking for a TripIt Alternative? Start Here | tripit alternative | Comparison | 1,800 | [x] |
 | 9 | Commercial | Trip Planner Apps Without a Subscription (Yes, They Exist) | trip planner app no subscription | Buyer's guide | 1,600 | ☐ |
 | 10 | Comparison | Notion Travel Planner Template vs an Actual Trip App | notion travel planner template | Honest comparison + free template | 1,800 | ☐ |
 | 11 | Checklist | The Travel Documents Checklist (What You Need, By Destination Type) | travel documents checklist | Checklist | 1,500 | [x] |
