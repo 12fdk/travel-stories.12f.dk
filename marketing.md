@@ -1,6 +1,6 @@
 # Travel Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-19 (built Dec 21 #4 carousel, travel diary — postiz:cmxtnfxsm0000uw8tiapbop40, ready 2026-12-28T00:00Z)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-20 (built Dec 21 #5 reel, search/archive — postiz:cmxv3twur0005uw8t6ab5gxfi, ready 2026-12-23T23:00Z)
 
 ## 1. What this is & how it's updated
 
@@ -493,6 +493,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 REVIEW RUN: none due (Sunday; §7 runs Mondays — the Mon 2026-12-14 window re-runs the NO-DATA posts flagged 2026-12-07/11-30) | — | NO-DATA | No row due: first queued row Dec 21 #1 (week starts 2026-12-21, 8 days out — outside the 7-day window; the window opens 2026-12-14). Schedule: Reykjavik 2026-12-14T15:00Z and Provence 2026-12-15T23:00Z ready, no failed posts, nothing queued on the 12F platform. plan_prune: nothing to remove. Funnel 7d: 0 social-landing, 1 store tap, 59pv/50 visits, google top referrer.
 REVIEW RUN (Mon 2026-12-14): §7 — 0 posts judgeable (script: 0 with 7-day results; cmxf6wxnh day 3, judge when 7+ days old). Re-ran the NO-DATA posts flagged 2026-12-07/11-30: old-platform docs metrics still frozen (6b0e13cf: last collected 2026-12-01T02:00Z, igReach 0/fb null); all flagged posts now outside the 7–13-day window — stay NO-DATA, no judgement, no plan change.
 | 2026-12-19 | Built §6 Dec 21 #4 (carousel, travel diary/archive) — post cmxtnfxsm0000uw8tiapbop40 (Postiz, ts-social-20261221-4) | — | BUILT | ready 2026-12-28T00:00Z: first in-window slot after next-allowed 12-19T00:00Z (Mon 21 00:00Z/23:00Z, Tue 22 00:00Z/23:00Z all taken; Mon 28 free; 20h + 5-in-7 OK). Funnel 7d: social 0/0, 0 taps, 77pv (prev 64) → product-forward. Look: lamp-lit keepsakes on dark walnut, indoors, tungsten pool, low 3/4 macro, no people (row scene; recent all outdoor). 8 slides: 6 fresh photos (media prefix ts-social-20261219-4; slide 6 re-rendered) + 2 text. Design PASS r2. |
+| 2026-12-20 | Built §6 Dec 21 #5 (reel, search/archive) — post cmxv3twur0005uw8t6ab5gxfi (ts-social-20261221-5) | — | BUILT | ready 2026-12-23T23:00Z (the 12-20T00:00Z slot had passed at create time; first in-window slot Dec 20 23:00Z = Copenhagen Dec 21, taken → design fallback; Dec 24 free; 24h from Japan; 4 of 5 in 7d). Funnel 7d: social 0/0, 0 taps, 79pv (prev 61). Look: Chain Bridge old-gold over cold Danube mist, verdigris water, pewter sky; no fireworks/frost/neon/bike; bold skin #1E2A2B/#FFF8E7/#E3B94E; v4 d-major (last 6 reels cycled all 6 variants — oldest repeat 6 back). Footage 49.5–51.0 s (diary photo → expenses/notes dashboard; no offline-maps row; zero overlap with used windows). -14.1 LUFS / TP -1.5. Deviations: IG reader question, FB share-ask, FB without store URL (§4), WARN new-visual/4s on the 5 s c1 (kept per design); status commit pushed 9b724de. |
 
 ## 9. Open questions & watch items
 
