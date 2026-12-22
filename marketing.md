@@ -235,8 +235,6 @@ weeks. Hooks never state an unverified date or any statistic.
 
 | Week of | # | Format | Feature / message | Hook (first 1–2 s) | Music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Dec 21 | 2 | Carousel | Several trips, one app | "2027: Porto in March, Croatia in June, Japan in autumn — where do the plans live?" | — | paper atlas and passport flat-lay, crisp white January sun | built 2026-12-17 postiz:cmxqsbbjs000zuw996ryni86w ts-social-20261221-2 |
-| Dec 21 | 3 | Reel | Countdown widget | "Japan in April, 100 days away: the countdown widget does the waiting." | v1 a-major | a snow-capped volcano over a still lake, crisp blue sky | built 2026-12-18 postiz:cmxs9uzaa0000uw8tkcdqmmz5 ts-social-20261221-3 |
 | Dec 21 | 4 | Carousel | Travel diary / archive | "Thailand, Madeira, Lisbon: every 2026 trip's photos and notes, kept by day." | — | postcards and ticket stubs on dark wood, warm lamp light | built 2026-12-19 postiz:cmxtnfxsm0000uw8tiapbop40 ts-social-20261221-4 |
 | Dec 21 | 5 | Reel | Search / archive | "New Year's Eve in Budapest: the 11 pm river cruise — find its confirmation in one search." | v4 d-major | chain bridge lit gold over the Danube at night, cold river mist | built 2026-12-20 postiz:cmxv3twur0005uw8t6ab5gxfi ts-social-20261221-5 |
 | Dec 28 | 1 | Reel | Budget tracking | "Croatia in June on €1,500: set the budget before you book anything." | v5 c-min | walled sea town in winter sun, empty, cool turquoise | built 2026-12-22 postiz:cmxxxnrrv000kuw8tfm8k39jg ts-social-20261228-1 |
