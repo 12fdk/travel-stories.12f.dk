@@ -236,8 +236,7 @@ weeks. Hooks never state an unverified date or any statistic.
 | Week of | # | Format | Feature / message | Hook (first 1–2 s) | Music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Dec 21 | 4 | Carousel | Travel diary / archive | "Thailand, Madeira, Lisbon: every 2026 trip's photos and notes, kept by day." | — | postcards and ticket stubs on dark wood, warm lamp light | built 2026-12-19 postiz:cmxtnfxsm0000uw8tiapbop40 ts-social-20261221-4 |
-| Dec 28 | 1 | Reel | Budget tracking | "Croatia in June on €1,500: set the budget before you book anything." | v5 c-min | walled sea town in winter sun, empty, cool turquoise | built 2026-12-22 postiz:cmxxxnrrv000kuw8tfm8k39jg ts-social-20261228-1 |
-| Dec 28 | 2 | Carousel | Day-by-day plans | "Venice for Carnival (Jan 30 – Feb 9): 3 days, day by day." | — | gondolas in fog by the lagoon, silver light | queued |
+| Dec 28 | 2 | Carousel | Day-by-day plans | "Venice for Carnival (Jan 30 – Feb 9): 3 days, day by day." | — | gondolas in fog by the lagoon, silver light | built 2026-12-25 postiz:cmy2831aq0007uwaf0iuowxwh ts-social-20261228-2 |
 | Dec 28 | 3 | Reel | Bookings + expenses (business) | "Business trip to Singapore in January: flight, hotel, client dinners — the expenses for the report." | v0 c-major | bay skyline at night in rain, purple-teal reflections | queued |
 | Dec 28 | 4 | Carousel | Packing list | "January sun in the Canaries: the 7-day beach packing list." | — | black lava fields and white houses, hard sun | queued |
 | Dec 28 | 5 | Reel | Price / account (free, no account) | "Planning the Azores for May? Start the trip tonight — free, no account needed." | v3 e-min | volcanic crater lakes, one green one blue, winter mist on the rim | queued |
