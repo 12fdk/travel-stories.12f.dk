@@ -45,7 +45,7 @@ Estimates below are *educated guesses* — confirm with a real tool before sched
 | 1 | best trip planner apps ✅ | 1k–3k | 30–45 | Commercial/round-up | ☐ |
 | 2 | trip planner app no subscription | 50–200 | 5–15 | Commercial (perfect intent match) | ☐ |
 | 3 | tripit alternative ✅ | 300–800 | 15–25 | Commercial | ☐ |
-| 4 | wanderlog alternative | 100–400 | 10–20 | Commercial | ☐ |
+| 4 | wanderlog alternative ✅ | 100–400 | 10–20 | Commercial | ☐ |
 | 5 | free travel planner app | 300–700 | 20–30 | Commercial | ☐ |
 | 6 | travel journal app | 500–1.5k | 20–35 | Commercial | ☐ |
 | 7 | trip budget app ✅ | 200–500 | 15–25 | Commercial | ☐ |
@@ -130,7 +130,7 @@ Each post links to 2–3 others (internal linking), includes a contextual CTA to
 | 11 | Checklist | The Travel Documents Checklist (What You Need, By Destination Type) | travel documents checklist | Checklist | 1,500 | [x] |
 | 12 | ★ Freebie | The Free Travel Itinerary Template (Day-by-Day) | travel itinerary template | Template + guide | 2,000 | [x] |
 | 13 | How-to | The Trip Planning Timeline: What to Do 3, 2, and 1 Months Out | trip planning timeline | Timeline guide | 1,800 | [x] |
-| 14 | Comparison | Wanderlog Alternative: What to Use Instead (and Why) | wanderlog alternative | Comparison | 1,800 | ☐ |
+| 14 | Comparison | Wanderlog Alternative: What to Use Instead (and Why) | wanderlog alternative | Comparison | 1,800 | [x] |
 | 15 | How-to | How Much Cash to Bring on Vacation (Real Numbers by Country Type) | how much cash to bring on vacation | Focused guide | 1,400 | [x] |
 
 **Why this order:**
