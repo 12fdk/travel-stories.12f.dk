@@ -1,6 +1,6 @@
 # Travel Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-26 (Dec 28 #3 bookings+expenses reel built, Postiz cmy3opfw7000guwafx3tjhi9p)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-27 (Dec 28 #4 packing-list carousel built, Postiz cmy52i81l000luwafvqdwpgtm)
 
 ## 1. What this is & how it's updated
 
@@ -493,6 +493,7 @@ REVIEW RUN (Mon 2026-12-14): §7 — 0 posts judgeable (script: 0 with 7-day res
 | 2026-12-24 | cmxgwd02t001muw7rryopvcsc "Driving south for Christmas, Lyon to Provence: 3 stops on the map, every fuel stop logged." (reel, road trip + expenses) | IG r87/l0/c0/s0/sh0 · FB plays 0/l0/c0/s0/sh0 · Umami 7d 0 ig landings, 3 fb landings, 0 store taps | PASS | EXPLORE: dawn road-trip reel, bold lavender skin, music v3. Reach 87 beat the median (44.5) and is the app best so far (>=50): BREAKOUT — one of the next posts may vary it (dawn-road angle). |
 | 2026-12-25 | Built §6 Dec 28 #2 (carousel, day-by-day plans, Venice Carnival) — post cmy2831aq0007uwaf0iuowxwh (Postiz, ts-social-20261228-2) | — | BUILT | ready 2026-12-29T23:00Z: schedule printed next-allowed 12-25T23:00Z but the 5-in-7 cap refuses it (6 posts in the 12-21..12-28 window); 12-29T23:00Z clears (4 prior 7d, 47h from the 12-28T00Z ready post, Copenhagen 12-30 free). Funnel 7d: 3 FB landings, 0 taps, 64pv (prev 82) → reach is the problem. EXPLORE: first non-photographic post — flat risograph cut-paper poster art (plum/vermilion/apricot/gold on cream), 9 slides: 4 fresh art stills + 5 text; a4 re-rendered (tower-arch silhouettes, review FAIL round 1 → PASS round 2). Design task 20261225-0036. |
 | 2026-12-26 | Built §6 Dec 28 #3 (reel, bookings+expenses business, Singapore) — post cmy3opfw7000guwafx3tjhi9p (Postiz, ts-social-20261228-3) | — | BUILT | ready 2026-12-29T02:00:00Z (earliest valid: 5-in-7 cap, 26h/21h gap, Copenhagen Dec 28/30 taken). EXPLORE: lo-fi disposable-camera flash snapshots, deadpan business-trip-admin text — vs polished cinematic. 5 fresh stills + real bookings footage 19.5-22.0s; flash-red bars, warm-white on near-black; music v0 c-major. Gate 1 + Claude review PASS. Funnel 7d: 3 FB landings, 0 taps, 72pv (prev 77) → reach is the limit. |
+| 2026-12-27 | Built §6 Dec 28 #4 (carousel, packing list, Canaries) — post cmy52i81l000luwafvqdwpgtm (Postiz, ts-social-20261228-4) | — | BUILT | ready 2026-12-30T23:00Z: the 5-in-7 cap refuses any 12-27 slot (design fallback, per §8 12-25 precedent); Copenhagen Dec 31 free, 24h from 12-29T23Z. EXPLORE: B&W fine-art lava fields + whitewashed walls, hard side-sun, ONE marigold-yellow packing item per frame, small against big empty sky — vs full-colour destination scenes. 9 slides: 7 fresh photos + 2 text. Gate 1 + Claude review PASS (round 2: slide-9 list needed dot separators). Funnel 7d: 3 FB landings, 0 taps, 69pv (prev 79) → reach is the limit. |
 
 ## 9. Open questions & watch items
 
