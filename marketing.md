@@ -1,6 +1,6 @@
 # Travel Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-27 (Dec 28 #4 packing-list carousel built, Postiz cmy52i81l000luwafvqdwpgtm)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-29 (§7 review: Amsterdam NYE reel PASS, what-works block, Dec 21 #4 pruned)
 
 ## 1. What this is & how it's updated
 
@@ -235,7 +235,6 @@ weeks. Hooks never state an unverified date or any statistic.
 
 | Week of | # | Format | Feature / message | Hook (first 1–2 s) | Music | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
-| Dec 21 | 4 | Carousel | Travel diary / archive | "Thailand, Madeira, Lisbon: every 2026 trip's photos and notes, kept by day." | — | postcards and ticket stubs on dark wood, warm lamp light | built 2026-12-19 postiz:cmxtnfxsm0000uw8tiapbop40 ts-social-20261221-4 |
 | Dec 28 | 2 | Carousel | Day-by-day plans | "Venice for Carnival (Jan 30 – Feb 9): 3 days, day by day." | — | gondolas in fog by the lagoon, silver light | built 2026-12-25 postiz:cmy2831aq0007uwaf0iuowxwh ts-social-20261228-2 |
 | Dec 28 | 3 | Reel | Bookings + expenses (business) | "Business trip to Singapore in January: flight, hotel, client dinners — the expenses for the report." | v0 c-major | bay skyline at night in rain, purple-teal reflections | built 2026-12-26 postiz:cmy3opfw7000guwafx3tjhi9p |
 | Dec 28 | 4 | Carousel | Packing list | "January sun in the Canaries: the 7-day beach packing list." | — | black lava fields and white houses, hard sun | built 2026-12-27 postiz:cmy52i81l000luwafvqdwpgtm ts-social-20261228-4 |
@@ -349,6 +348,20 @@ Plan totals (by week-of month): 53 posts remain in §6 — Dec 13, Jan 20, Feb 2
    ```
 
 ## 8. Learnings log
+
+<!-- what-works: 2026-12-29 -->
+**What works** (written 2026-12-29, n=4 posts with 7-day results; next rewrite due 2027-01-05)
+
+- Evidence: n=4 posts have 7-day results; nothing has held over 8+ posts, so no pattern yet — every line below is an early sign. Median reach 5 (0, 2, 8, 87), so the breakout bar is 15 (3x).
+- [experiment: dawn road-trip reel, Lyon to Provence, bold lavender skin, music v3] reach 87, eng 0. BREAKOUT — 17x the median of 5 and the app's best so far. Early sign (n=1); may be varied once on the dawn-road angle.
+- [experiment: NYE night-canal reel, Amsterdam, indigo sky, amber gable glow, fireworks bokeh] reach 8, eng 0. Early sign (n=1).
+- [experiment: bright-daylight Christmas-market video, Vienna] reach 2, eng 0. Early sign (n=1).
+- [experiment: midday carousel, Reykjavik midwinter] reach 0, eng 0. Early sign (n=1).
+- Format: video n=3 (median reach 8) vs carousel n=1 (reach 0) — too few to compare. Saves are 0 everywhere, so the carousel-saves test is untested.
+- Funnel: 0 IG landings, 3 FB landings this week (logged in Built rows, not tied to a post), 0–1 store taps. Reach is the limit. Likes, comments, saves and shares are 0 on all 4, so engagement tells us nothing yet.
+- Already tried but not yet reviewed (Dec 28 builds): risograph cut-paper, disposable-camera flash, B&W lava fields with one yellow item, tilt-shift miniature. Not untried.
+- Next week, try: a hook-first text-only reel with no b-roll; a split-screen "before/after" planning mess; a UGC-style voiceover caption tone.
+<!-- /what-works -->
 
 Append-only. Newest at bottom. Never edit or delete rows.
 
@@ -494,6 +507,7 @@ REVIEW RUN (Mon 2026-12-14): §7 — 0 posts judgeable (script: 0 with 7-day res
 | 2026-12-25 | Built §6 Dec 28 #2 (carousel, day-by-day plans, Venice Carnival) — post cmy2831aq0007uwaf0iuowxwh (Postiz, ts-social-20261228-2) | — | BUILT | ready 2026-12-29T23:00Z: schedule printed next-allowed 12-25T23:00Z but the 5-in-7 cap refuses it (6 posts in the 12-21..12-28 window); 12-29T23:00Z clears (4 prior 7d, 47h from the 12-28T00Z ready post, Copenhagen 12-30 free). Funnel 7d: 3 FB landings, 0 taps, 64pv (prev 82) → reach is the problem. EXPLORE: first non-photographic post — flat risograph cut-paper poster art (plum/vermilion/apricot/gold on cream), 9 slides: 4 fresh art stills + 5 text; a4 re-rendered (tower-arch silhouettes, review FAIL round 1 → PASS round 2). Design task 20261225-0036. |
 | 2026-12-26 | Built §6 Dec 28 #3 (reel, bookings+expenses business, Singapore) — post cmy3opfw7000guwafx3tjhi9p (Postiz, ts-social-20261228-3) | — | BUILT | ready 2026-12-29T02:00:00Z (earliest valid: 5-in-7 cap, 26h/21h gap, Copenhagen Dec 28/30 taken). EXPLORE: lo-fi disposable-camera flash snapshots, deadpan business-trip-admin text — vs polished cinematic. 5 fresh stills + real bookings footage 19.5-22.0s; flash-red bars, warm-white on near-black; music v0 c-major. Gate 1 + Claude review PASS. Funnel 7d: 3 FB landings, 0 taps, 72pv (prev 77) → reach is the limit. |
 | 2026-12-27 | Built §6 Dec 28 #4 (carousel, packing list, Canaries) — post cmy52i81l000luwafvqdwpgtm (Postiz, ts-social-20261228-4) | — | BUILT | ready 2026-12-30T23:00Z: the 5-in-7 cap refuses any 12-27 slot (design fallback, per §8 12-25 precedent); Copenhagen Dec 31 free, 24h from 12-29T23Z. EXPLORE: B&W fine-art lava fields + whitewashed walls, hard side-sun, ONE marigold-yellow packing item per frame, small against big empty sky — vs full-colour destination scenes. 9 slides: 7 fresh photos + 2 text. Gate 1 + Claude review PASS (round 2: slide-9 list needed dot separators). Funnel 7d: 3 FB landings, 0 taps, 69pv (prev 79) → reach is the limit. |
+| 2026-12-29 | cmxpe2mn9000quw99fpwxlkh4 "New Year's Eve in Amsterdam, network jammed at midnight: the plan still opens." (reel, offline access, dec21-1) | IG r8/l0/c0/s0/sh0 · FB plays 0/react 0/eng 0 · Umami 7d: 0 social landings, 1 store tap (hero-app-store-click) | PASS | EXPLORE: NYE Amsterdam night-canal look (indigo sky, amber gable glow, fireworks bokeh, frost). Reach 8 = PASS (>=5) but eng 0; no median comparison yet (3 earlier results). No change. |
 
 ## 9. Open questions & watch items
 
