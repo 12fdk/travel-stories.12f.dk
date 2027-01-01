@@ -47,7 +47,7 @@ Estimates below are *educated guesses* — confirm with a real tool before sched
 | 3 | tripit alternative ✅ | 300–800 | 15–25 | Commercial | ☐ |
 | 4 | wanderlog alternative ✅ | 100–400 | 10–20 | Commercial | ☐ |
 | 5 | free travel planner app | 300–700 | 20–30 | Commercial | ☐ |
-| 6 | travel journal app | 500–1.5k | 20–35 | Commercial | ☐ |
+| 6 | travel journal app ✅ | 500–1.5k | 20–35 | Commercial | ☐ |
 | 7 | trip budget app ✅ | 200–500 | 15–25 | Commercial | ☐ |
 | 8 | travel diary app | 200–500 | 15–25 | Commercial | ☐ |
 | 9 | trip organizer app | 100–300 | 10–20 | Commercial | ☐ |
@@ -150,7 +150,7 @@ Each post links to 2–3 others (internal linking), includes a contextual CTA to
 
 | Week | Type | Working title | Primary keyword | Format | Word target | Done |
 |---|---|---|---|---|---|---|
-| 16 | Commercial | The Best Travel Journal Apps (and What a Paper Journal Still Does Better) | travel journal app | Honest round-up | 2,000 | ☐ |
+| 16 | Commercial | The Best Travel Journal Apps (and What a Paper Journal Still Does Better) | travel journal app | Honest round-up | 2,000 | [x] |
 | 17 | Listicle | 50 Travel Journal Prompts (For Before, During, and After the Trip) | travel journal prompts | Prompt list + share bait | 1,800 | ☐ |
 | 18 | How-to | How to Organize Travel Photos After a Trip (Before You Forget the Stories) | how to organize travel photos | Practical guide | 1,800 | ☐ |
 | 19 | Narrative | How to Document Your Travels Without It Becoming a Chore | how to document your travels | Personal narrative + method | 1,500 | ☐ |
