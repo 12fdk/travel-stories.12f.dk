@@ -1,6 +1,6 @@
 # Travel Stories — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-31 (built dec28-5 type-only reel postiz:cmyasgndw; §7 logged dec21-3 HOLD; pruned Dec 28 #4)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2027-01-02 (jan4-1 POV cherry-blossom reel built, postiz:cmydrenfi0003p2b57sdw3h8v)
 
 ## 1. What this is & how it's updated
 
@@ -509,6 +509,7 @@ REVIEW RUN (Mon 2026-12-14): §7 — 0 posts judgeable (script: 0 with 7-day res
 | 2026-12-31 | Built §6 Dec 28 #5 (reel, price/account free-no-account) — post cmyasgndw0000uwesa1jeu6e1 (Postiz, ts-social-20261228-5) | — | BUILT | ready 2026-12-31T23:00Z (next-allowed; 24h gap; Copenhagen Jan 1 free). EXPLORE: hook-first type-only reel, no b-roll — white Anton caps in magenta #E6007E bars on graphite #17181A PIL textures, 4 scenes + end card, 16 s, music v3 e-min (oldest repeat per §8 precedent). aiMedia false. Gate 1 + Claude review PASS r1. Funnel 7d: 0 landings, 1 tap, 96pv → reach is the limit. |
 | 2027-01-01 | cmxv3twur0005uw8t6ab5gxfi "New Year's Eve in Budapest: the 11 pm river cruise — find its confirmation in one search." (reel, Search/archive) | IG r3/l0/c0/s0/sh0 (views 4, skip 66%) · FB plays 0/react 0 · Umami 7d: 0 landings, 1 store tap (not attributable) | HOLD | EXPLORE: Budapest NYE Danube look (Chain Bridge old-gold, cold river mist). Reach 3 = 1.2x the median of 2.5 (last 6), below the 3x breakout bar; reading NOT TESTED (4 views, 50 needed). No change (EXPLORE: §7 actions off). |
 | 2027-01-02 | cmxxxnrrv000kuw8tfm8k39jg "Croatia in June on €1,500: set the budget before you book anything." (reel, budget tracking, Dec 28 #1) | IG r6/l0/c0/s0/sh0 (views 6, skip 80%) · FB plays 0/react 0/eng 0 · Umami 7d 0 landings, 1 store tap (not attributable) | PASS | EXPLORE: tilt-shift miniature tabletop of Adriatic objects, deadpan receipt tone — reach 6 = 2x the median of 3 (last 7), below the 3x breakout bar; reading NOT TESTED (6 views). No change (EXPLORE: §7 actions off). |
+| 2027-01-04 | cmydrenfi0003p2b57sdw3h8v "Japan for cherry blossom: 10 days, Tokyo to Kyoto, day by day." (reel, POV Day 1–10 journey, jan4-1) | built 2027-01-02, scheduled 2027-01-04T23:00Z | EXPLORE: first-person POV journey reel with Day-counter captions, no app footage (no clean unused day-by-day moment exists) — we usually open on real app footage. Music v2 g-min (oldest last use). Jan 2 23:00Z slot refused by the 5-in-7 cap; Jan 4 23:00Z is the first accepted slot. Claude review PASS (round 2). |
 
 ## 9. Open questions & watch items
 
